@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0716">
+  <meta name="description" content="Vishal K — MCA, technology enthusiast and aspiring software developer. Explore projects, skills and education.">
+  <title>Vishal K — Digital Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="particles" aria-hidden="true"></canvas>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <div class="page-shell">
+    <header class="topbar glass">
+      <a class="brand" href="#home" aria-label="Vishal K home"><span class="brand-mark">V</span><span>VISHAL<span class="brand-dot">.</span></span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
+      <nav id="navLinks">
+        <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#education">Education</a>
+        <a class="nav-contact" href="#contact">Let's connect <span>↗</span></a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero section" id="home">
+        <div class="hero-copy reveal">
+          <div class="eyebrow"><span class="status-dot"></span> OPEN TO LEARNING & OPPORTUNITIES</div>
+          <p class="hero-kicker">HELLO, I'M</p>
+          <h1>Vishal <span class="gradient-text">K.</span></h1>
+          <div class="role-line"><span class="role-prefix">I AM</span><span id="roleText">MCA</span><span class="cursor">|</span></div>
+          <p class="hero-description">A curious mind with a passion for technology, thoughtful design and building digital experiences that make everyday interactions simpler.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects">Explore my work <span>↗</span></a>
+            <a class="button button-ghost" href="#contact">Get in touch</a>
+          </div>
+          <div class="hero-meta"><span><i class="meta-icon">⌖</i> Tamil Nadu, India</span><span class="meta-divider"></span><span>Technology · Creativity · Growth</span></div>
+        </div>
+        <div class="hero-visual reveal">
+          <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+          <div class="glass-orb orb-back"></div><div class="glass-orb orb-front"></div>
+          <div class="profile-frame glass">
+            <div class="profile-top"><span>PROFILE / 01</span><span class="live-indicator">●</span></div>
+            <div class="photo-wrap"><img src="assets/profile.webp" alt="Portrait of Vishal K"></div>
+            <div class="profile-bottom"><div><strong>Vishal K.</strong><small>MCA · Developer</small></div><span class="profile-arrow">↗</span></div>
+          </div>
+          <div class="float-chip chip-code glass"><span class="chip-symbol">&lt;/&gt;</span><span><b>Code</b><small>Build & explore</small></span></div>
+          <div class="float-chip chip-creative glass"><span class="chip-symbol">✳</span><span><b>Creative</b><small>Design & imagine</small></span></div>
+          <div class="visual-caption">DESIGNED TO KEEP EVOLVING <span>✦</span></div>
+        </div>
+        <a class="scroll-cue" href="#about"><span class="scroll-line"></span> SCROLL TO EXPLORE</a>
+      </section>
+
+      <section class="section about-section" id="about">
+        <div class="section-heading reveal"><span class="section-index">01 / ABOUT</span><h2>Curiosity meets <span class="gradient-text">creation.</span></h2></div>
+        <div class="about-grid">
+          <div class="about-main glass reveal"><div class="card-glow"></div><span class="mini-label">A LITTLE INTRODUCTION</span>
+            <h3>Driven by curiosity.<br><span class="muted-gradient">Focused on what’s next.</span></h3>
+            <p>I’m Vishal K, an MCA professional with a foundation in computer applications and a genuine interest in how technology can solve real-world problems. I enjoy exploring programming concepts, creating clean and engaging interfaces, and turning ideas into practical digital solutions.</p>
+            <p>My learning journey brings together software development, web technologies and creative tools. I value continuous improvement, collaboration and the small details that make a product feel intuitive. I’m always looking to strengthen my skills, take on meaningful challenges and grow through hands-on experience.</p>
+            <div class="about-signoff"><span class="signature">VK</span><span>Learn with purpose. Create with intent.</span></div>
+          </div>
+          <div class="about-side reveal">
+            <div class="info-tile glass"><span class="tile-icon">⌘</span><div><small>FOCUS</small><strong>Software & Web Development</strong></div></div>
+            <div class="info-tile glass"><span class="tile-icon">✧</span><div><small>INTERESTS</small><strong>Technology · Design · Innovation</strong></div></div>
+            <div class="info-tile glass"><span class="tile-icon">⌖</span><div><small>BASED IN</small><strong>Tamil Nadu, India</strong></div></div>
+            <div class="quote-card"><span>“</span><p>Every new skill is another way to turn an idea into something real.</p><small>— PERSONAL PHILOSOPHY</small></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="skills">
+        <div class="section-heading reveal"><span class="section-index">02 / CAPABILITIES</span><h2>Tools I use to <span class="gradient-text">create.</span></h2><p>A growing toolkit across development, productivity and creative work.</p></div>
+        <div class="skills-grid">
+          <article class="skill-card glass reveal"><div class="skill-card-head"><span class="skill-icon">&lt;/&gt;</span><span class="skill-count">01</span></div><h3>Programming</h3><p>Building logic, understanding core concepts and solving problems.</p><div class="tags"><span>Python</span><span>C++</span><span>Java</span></div></article>
+          <article class="skill-card glass reveal"><div class="skill-card-head"><span class="skill-icon">◈</span><span class="skill-count">02</span></div><h3>Web Development</h3><p>Creating responsive interfaces and interactive web experiences.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>React.js</span><span>TypeScript</span></div></article>
+          <article class="skill-card glass reveal"><div class="skill-card-head"><span class="skill-icon">▦</span><span class="skill-count">03</span></div><h3>Productivity</h3><p>Working efficiently with everyday digital productivity tools.</p><div class="tags"><span>MS Office</span><span>Google Workspace</span><span>Typewriting</span></div></article>
+          <article class="skill-card glass reveal"><div class="skill-card-head"><span class="skill-icon">✳</span><span class="skill-count">04</span></div><h3>Creative Skills</h3><p>Bringing ideas to life through visual communication and media.</p><div class="tags"><span>Video Editing</span><span>Designing</span></div></article>
+        </div>
+      </section>
+
+      <section class="section projects-section" id="projects">
+        <div class="section-heading reveal"><span class="section-index">03 / SELECTED WORK</span><h2>Ideas into <span class="gradient-text">reality.</span></h2><p>A practical project combining web technology and hardware integration.</p></div>
+        <article class="project-card glass reveal">
+          <div class="project-art">
+            <div class="project-art-grid"></div><div class="device-glow"></div>
+            <div class="remote-device"><div class="remote-top"><span>UNIVERSAL</span><i></i></div><div class="remote-screen">IR<span>LINK</span></div><div class="remote-pad"><b>+</b><b>⌂</b><b>−</b><b>◀</b><b>●</b><b>▶</b></div><div class="remote-led"></div></div>
+            <div class="signal signal-one"></div><div class="signal signal-two"></div><span class="art-caption">SMART CONTROL / IR</span>
+          </div>
+          <div class="project-content"><span class="mini-label">FEATURED PROJECT · 01</span><h3>Universal IR<br><span class="gradient-text">Remote Controller</span></h3>
+            <p>A web-based universal remote control concept that connects a React interface with an Arduino Nano IR blaster. The project is designed to send appliance commands through a simple, device-focused interface, bringing software and hardware together in one practical solution.</p>
+            <div class="project-points"><span>✦ Device and brand selection</span><span>✦ Interactive remote interface</span><span>✦ USB serial communication</span></div>
+            <div class="tags"><span>React.js</span><span>TypeScript</span><span>Tailwind CSS</span><span>Arduino Nano</span><span>IRremote</span></div>
+            <span class="project-note">ACADEMIC / PERSONAL PROJECT</span>
+          </div>
+        </article>
+      </section>
+
+      <section class="section education-section" id="education">
+        <div class="section-heading reveal"><span class="section-index">04 / EDUCATION</span><h2>Learning is a <span class="gradient-text">journey.</span></h2></div>
+        <div class="education-card glass reveal"><div class="education-icon">✧</div><div class="education-copy"><span class="mini-label">UNDERGRADUATE EDUCATION</span><h3>Bachelor of Computer Applications <span>(BCA)</span></h3><p>Don Bosco College</p><div class="education-foot"><span>Computer Applications</span><span class="education-status"><i></i> Completed</span></div></div><div class="education-watermark">BCA</div></div>
+      </section>
+
+      <section class="section contact-section" id="contact">
+        <div class="contact-panel glass reveal"><div class="contact-orb"></div><span class="section-index">05 / CONTACT</span><h2>Have an idea?<br><span class="gradient-text">Let’s connect.</span></h2><p>I’m always open to conversations about technology, collaboration and opportunities to learn and contribute. Feel free to reach out.</p>
+          <div class="contact-links"><a class="contact-link" href="mailto:vishalkarthikeyan08@gmail.com"><span class="contact-link-icon">✉</span><span><small>EMAIL ME</small><strong>vishalkarthikeyan08@gmail.com</strong></span><b>↗</b></a><a class="contact-link" href="tel:+919489956627"><span class="contact-link-icon">⌕</span><span><small>CALL ME</small><strong>+91 94899 56627</strong></span><b>↗</b></a></div>
+          <a class="button button-primary contact-button" href="mailto:vishalkarthikeyan08@gmail.com?subject=Hello%20Vishal">Start a conversation <span>↗</span></a>
+        </div>
+      </section>
+    </main>
+    <footer><a class="brand footer-brand" href="#home"><span class="brand-mark">V</span><span>VISHAL<span class="brand-dot">.</span></span></a><span>Designed with curiosity & crafted with care.</span><span>© <span id="year"></span> Vishal K</span></footer>
+  </div>
+  <button class="back-top glass" id="backTop" aria-label="Back to top">↑</button>
+  <script src="script.js"></script>
+</body>
+</html>
